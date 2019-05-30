@@ -3,5 +3,9 @@
 
 ***
 
-### build
+### install npm packages
+```
+cd <project directory>
+npm install
+```
 
